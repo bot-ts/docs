@@ -235,36 +235,6 @@ export async function updateUserBalance(userId: string, amount: number) {
 }
 ```
 
-### 5. Embed builders
-
-```typescript
-// src/namespaces/embeds.ts
-
-import discord from "discord.js"
-import { COLORS } from "#namespaces/constants"
-
-export function successEmbed(title: string, description?: string) {
-  return new discord.EmbedBuilder()
-    .setColor(COLORS.success)
-    .setTitle(`✅ ${title}`)
-    .setDescription(description ?? null)
-}
-
-export function errorEmbed(title: string, description?: string) {
-  return new discord.EmbedBuilder()
-    .setColor(COLORS.error)
-    .setTitle(`❌ ${title}`)
-    .setDescription(description ?? null)
-}
-
-export function infoEmbed(title: string, description?: string) {
-  return new discord.EmbedBuilder()
-    .setColor(COLORS.info)
-    .setTitle(title)
-    .setDescription(description ?? null)
-}
-```
-
 ## File location
 
 Namespaces are stored in the `src/namespaces/` directory:

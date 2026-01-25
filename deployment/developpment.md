@@ -35,11 +35,11 @@ Then fill in the required values.
 
 ### BOT_MODE values
 
-| Mode | Description |
-|------|-------------|
-| `factory` | Used internally by the CLI when generating a new project. |
-| `test` | Used for running tests. Skips some validations. |
-| `development` | Development mode with verbose logging. |
+| Mode         | Description |
+|--------------|-------------|
+| `factory`    | Reserved for framework developers, mainly for open source contributors and the lead developer (GhomKrosmonaute). If you are developing a bot, you should usually choose `development` mode instead. |
+| `test`       | Used for running tests. Skips some validations. |
+| `development`| Development mode with verbose logging. |
 | `production` | Production mode with optimized settings. |
 
 ### RUNTIME values
@@ -64,7 +64,7 @@ Then fill in the required values.
 
 | Variable | Description | Example |
 |----------|-------------|---------|
-| `BOT_GUILD` | Development guild ID. If set, slash commands are registered to this guild only (instant updates). | `"123456789012345678"` |
+| `BOT_GUILD` | Discord guild ID. If set, slash commands are registered to this guild only. | `"123456789012345678"` |
 | `BOT_LOCALE` | Day.js locale for date formatting. Must be a valid Day.js locale key. | `"en"`, `"fr"`, `"de"` |
 | `BOT_TIMEZONE` | IANA timezone for date/time operations. | `"Europe/Paris"`, `"America/New_York"` |
 
@@ -81,7 +81,7 @@ If you want to use the database feature, configure these variables:
 | `DB_DATABASE` | Database name. | - |
 
 {% hint style="info" %}
-You can configure the database using the CLI: `bot config database`
+You should configure the database using the CLI: `bot config database`
 {% endhint %}
 
 ## Example .env file
@@ -129,7 +129,7 @@ export const config = new Config({
 })
 ```
 
-Your custom variables will then be type-safe and accessible via `env.MY_API_KEY`.
+Your custom variables will then be type-safe and accessible via `env.MY_API_KEY` from `import env from "#core/env"`.
 
 ## Development workflow
 
