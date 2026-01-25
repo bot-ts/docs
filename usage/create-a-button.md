@@ -63,7 +63,7 @@ You can also use the button from an external function:
 
 ```typescript
 import discord from "discord.js"
-import { createButton } from "#code/button"
+import { createButton } from "#core/button"
 import buyButton from "#buttons/buy"
 
 await channel.send({
