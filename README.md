@@ -2,6 +2,9 @@
 description: Welcome to the bot.ts official documentation.
 ---
 
+> [!WARNING]
+> **Legacy repository, no longer maintained.** Development has moved to [bot-ts/dev](https://github.com/bot-ts/dev), under [`apps/docs`](https://github.com/bot-ts/dev/tree/master/apps/docs). Please open issues and pull requests there.
+
 # Introduction
 
 ![bot.ts banner](https://raw.githubusercontent.com/bot-ts/docs/master/.gitbook/assets/bot.ts-banner.png)
